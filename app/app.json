@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "MechNow",
+    "slug": "mechnow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FF6B00",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mechnow.app",
+      "config": {
+        "googleMapsApiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MechNow needs your location to find nearby mechanics.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "MechNow needs your location to provide live tracking."
+      }
+    },
+    "android": {
+      "package": "com.mechnow.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "MechNow needs your location to find nearby mechanics and provide live tracking."
+        }
+      ]
+    ]
+  }
+}
