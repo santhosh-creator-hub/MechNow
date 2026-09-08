@@ -15,7 +15,7 @@ const CONFIG = {
   
   // Maps
   GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY',
-  MAPBOX_TOKEN: 'enter map box token here',
+  MAPBOX_TOKEN: '',
   
   // Default map region (India - Hyderabad)
   DEFAULT_REGION: {
