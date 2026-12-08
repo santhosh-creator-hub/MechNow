@@ -1,8 +1,7 @@
 import { Platform } from 'react-native';
 
 const getBaseUrl = () => {
-  if (Platform.OS === 'android') return 'http://10.0.2.2:5000'; // Android emulator localhost
-  // If using physical device, replace with your PC's IP address e.g., 'http://192.168.1.5:5000'
+  if (Platform.OS === 'android') return 'http://172.16.13.8:5000'; // Physical Android device on the local network
   return 'http://localhost:5000'; // Web and iOS simulator
 };
 
